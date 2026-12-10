@@ -8,7 +8,7 @@ Na página **Google Drive**, qualquer pessoa pode conectar uma conta Google e es
 
 O token Google fica apenas na memória da aba. Backups novos não pedem senha; backups antigos criptografados ainda podem ser restaurados com a senha original. O app solicita apenas o escopo `drive.file`, voltado aos arquivos criados ou abertos por ele. O backup não é automático: salvar e restaurar são ações explícitas. Offline, o app continua funcionando como antes.
 
-O acesso de contas fora da lista de teste depende do público e da verificação configurados no Google Auth Platform.
+A política pública está em [privacidade.html](privacidade.html). O acesso de contas fora da lista de teste depende da publicação e da verificação configuradas no Google Auth Platform.
 
 ## Caderno de Erros
 
