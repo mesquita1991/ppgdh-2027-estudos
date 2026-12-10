@@ -3,29 +3,28 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#122b2b">
-<meta name="description" content="Backup privado do Horizonte no Google Drive, com funcionamento offline preservado.">
+<meta name="description" content="Backup do Horizonte no Google Drive da conta conectada, sem senha adicional.">
 <title>Google Drive · Horizonte</title>
-<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="horizon-v3.css"><link rel="stylesheet" href="central.css?v=4.1.0"><link rel="stylesheet" href="print-layout.css" media="print">
-<script src="data.js?v=4.1.0" defer></script><script src="project-default.js?v=4.1.0" defer></script><script src="print-layout.js?v=4.1.0" defer></script><script src="central-bridge.js?v=4.1.0" defer></script><script src="central.js?v=4.1.0" defer></script>
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="horizon-v3.css"><link rel="stylesheet" href="central.css?v=4.2.0"><link rel="stylesheet" href="print-layout.css" media="print">
+<script src="data.js?v=4.2.0" defer></script><script src="project-default.js?v=4.2.0" defer></script><script src="print-layout.js?v=4.2.0" defer></script><script src="central-bridge.js?v=4.2.0" defer></script><script src="central.js?v=4.2.0" defer></script>
 </head>
 <body>
 <a class="skip" href="#content">Ir ao conteúdo</a>
 <aside><div class="brand"><span class="logo">H</span><div><b>Horizonte</b><small>PPGDH · 2027</small></div></div>
 <nav aria-label="Áreas de trabalho">
 <a class="central-nav" href="index.html">Painel e estudos</a><a class="central-nav" href="studio.html#project">Projeto e escrita</a><a class="central-nav" href="laboratorio.html">Revisão crítica</a><a class="central-nav" href="homologacao.html#documents">Inscrição</a><a class="central-nav" aria-current="page" href="central.html">Google Drive</a>
-</nav><div class="sidefoot"><span class="dot"></span> Versão 4.1.0 · Linha 3<br><small>Offline no dispositivo · backup opcional no Google</small></div></aside>
+</nav><div class="sidefoot"><span class="dot"></span> Versão 4.2.0 · Linha 3<br><small>Offline no dispositivo · backup opcional no Google</small></div></aside>
 <main id="content">
-<header class="top"><div><small>HORIZONTE · PPGDH 2027</small><h1>Google Drive</h1><p class="muted">O app continua funcionando offline. Use esta tela para guardar uma cópia privada no Drive e restaurá-la quando precisar.</p></div><button id="theme" aria-label="Alternar tema">◐ Tema</button></header>
+<header class="top"><div><small>HORIZONTE · PPGDH 2027</small><h1>Google Drive</h1><p class="muted">O Horizonte funciona offline. Conecte uma conta Google para guardar e restaurar os dados nessa conta.</p></div><button id="theme" aria-label="Alternar tema">◐ Tema</button></header>
 <div id="notice" role="status" class="notice" hidden></div>
 <div class="central-grid">
-<section class="card wide drive-main"><div class="central-kicker">BACKUP PRIVADO · dr.viniciusmesquita@gmail.com</div><h2>Uma cópia protegida dos seus dados</h2>
-<p>Inclui progresso, Caderno de Erros, projeto, revisão crítica e inscrição. O backup é criptografado antes de sair do navegador e guardado como arquivo versionado na sua pasta do Google Drive.</p>
-<label>Senha do backup (mínimo 12 caracteres)<input id="drivePassword" type="password" autocomplete="new-password" minlength="12" placeholder="Crie uma senha e guarde-a"></label>
-<p class="central-note">A senha não é enviada ao Google. Sem ela, não será possível restaurar. O Horizonte não guarda essa senha.</p>
-<div class="actions"><button id="googleConnect" class="primary">1. Conectar Google</button><button id="googlePush" disabled>2. Salvar backup no Drive</button><button id="googlePull" disabled>Restaurar último backup</button><button id="googleDisconnect" hidden>Desconectar</button></div>
+<section class="card wide drive-main"><div class="central-kicker">BACKUP NA CONTA GOOGLE CONECTADA</div><h2>Backup do Horizonte</h2>
+<p>Inclui progresso, Caderno de Erros, projeto, revisão crítica e inscrição. Cada salvamento cria um arquivo JSON novo na pasta privada do Google Drive da conta conectada.</p>
+<p class="central-note">Sem senha adicional. O arquivo não tem criptografia própria: fica privado no Drive da conta conectada e pode ser acessado por quem tiver acesso a essa conta.</p>
+<div class="actions"><button id="googleConnect" class="primary">1. Conectar conta Google</button><button id="googlePush" disabled>2. Salvar backup</button><button id="googlePull" disabled>Restaurar último backup</button><button id="googleDisconnect" hidden>Desconectar</button></div>
 <p id="cloudStatus" class="central-note" role="status">Desconectado. O uso offline continua normal.</p>
 <a id="driveFolderLink" class="button" hidden target="_blank" rel="noopener noreferrer">Abrir pasta de backups no Google Drive</a>
-<details class="drive-sync"><summary>Como funciona e o que é enviado</summary><p>Ao salvar, o Horizonte envia uma cópia criptografada do progresso do Painel (incluindo o Caderno de Erros), Estúdio, Laboratório, Inscrição e preferências conhecidas. Cada salvamento cria um arquivo novo; não substitui versões anteriores. O token fica só na memória desta aba.</p><p>Ao restaurar, o app preserva uma cópia local dos estados atuais antes de aplicar o backup. A restauração exige sua confirmação. O Google só é acessado depois que você conecta a conta.</p></details>
+<details class="drive-sync"><summary>Como funciona e o que é enviado</summary><p>Ao salvar, o Horizonte envia um arquivo JSON sem criptografia adicional com o progresso do Painel (incluindo o Caderno de Erros), Estúdio, Laboratório, Inscrição e preferências conhecidas. O arquivo fica privado no Drive de quem conectou; cada salvamento cria uma nova versão. O token fica só na memória desta aba.</p><p>Ao restaurar, o app preserva uma cópia local dos estados atuais antes de aplicar o backup. Backups antigos criptografados ainda podem ser restaurados com a senha usada quando foram criados. O Google só é acessado depois que você conecta uma conta.</p><p><a href="privacidade.html">Política de privacidade</a></p></details>
 </section>
 <details class="central-advanced wide"><summary>Ferramentas extras: importar, exportar e arquivos locais</summary><div class="central-grid">
 <section class="card central-inbox"><div class="central-kicker">RECURSOS AVANÇADOS</div><h2>Receber e encaminhar arquivos</h2><p>Os arquivos selecionados ficam neste navegador e podem ser enviados ao módulo correspondente.</p>
