@@ -1,7 +1,7 @@
 {
   "schema": "horizonte-monitor-v2",
-  "checked_at": "2026-12-23T11:32:30.440698+00:00",
-  "last_successful": "2026-12-23T11:32:30.440698+00:00",
+  "checked_at": "2026-12-23T19:02:56.222861+00:00",
+  "last_successful": "2026-12-23T19:02:56.222861+00:00",
   "status": "verificado",
   "message": "Edital 10/2026 validado diretamente na API oficial, seu PDF por SHA-256, avisos, ofertas e notícias.",
   "sources": [
@@ -19,7 +19,7 @@
       "id": "avisos_edital_api",
       "url": "https://api.ufpb.br/sigaa/processo-seletivo/publico/editais/49486797/noticias",
       "status": "verificado",
-      "changed": true,
+      "changed": false,
       "digest": "135012997a19ecbf79748aa1c8684ef84a31e5ba7a148a47eb0254d5443e7360",
       "required": true,
       "bytes": 935,
@@ -39,7 +39,7 @@
       "id": "noticias_programa",
       "url": "https://sigaa.ufpb.br/sigaa/public/programa/noticiasGerais.jsf?id=1931&lc=pt_BR",
       "status": "verificado",
-      "changed": true,
+      "changed": false,
       "digest": "c1f0cd2a87213719a970228e03e27bd157130474d53a93bb715aa78c4e2ffd99",
       "required": true,
       "bytes": 156283,
@@ -96,18 +96,7 @@
       "title": "PROCESSO SELETIVO 2027: RESULTADO DAS SOLICITAÇÕES DE ISENÇÃO DE TAXA DE INSCRIÇÃO"
     }
   ],
-  "alerts": [
-    {
-      "source": "avisos_edital_api",
-      "url": "https://api.ufpb.br/sigaa/processo-seletivo/publico/editais/49486797/noticias",
-      "type": "conteudo_alterado"
-    },
-    {
-      "source": "noticias_programa",
-      "url": "https://sigaa.ufpb.br/sigaa/public/programa/noticiasGerais.jsf?id=1931&lc=pt_BR",
-      "type": "titulos_ou_links_alterados"
-    }
-  ],
+  "alerts": [],
   "selection_page": "https://sigaa.ufpb.br/publico/processo-seletivo/editais/49486797",
   "method": "API oficial usada pelo portal público SIGAA; fingerprint canônico JSON; SHA-256 de PDF e notícias."
 }
