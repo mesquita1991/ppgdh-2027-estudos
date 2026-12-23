@@ -1,7 +1,7 @@
 {
   "schema": "horizonte-monitor-v2",
-  "checked_at": "2026-12-23T00:31:24.086452+00:00",
-  "last_successful": "2026-12-23T00:31:24.086452+00:00",
+  "checked_at": "2026-12-23T11:32:30.440698+00:00",
+  "last_successful": "2026-12-23T11:32:30.440698+00:00",
   "status": "verificado",
   "message": "Edital 10/2026 validado diretamente na API oficial, seu PDF por SHA-256, avisos, ofertas e notícias.",
   "sources": [
@@ -19,10 +19,10 @@
       "id": "avisos_edital_api",
       "url": "https://api.ufpb.br/sigaa/processo-seletivo/publico/editais/49486797/noticias",
       "status": "verificado",
-      "changed": false,
-      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "changed": true,
+      "digest": "135012997a19ecbf79748aa1c8684ef84a31e5ba7a148a47eb0254d5443e7360",
       "required": true,
-      "bytes": 2,
+      "bytes": 935,
       "baseline": false
     },
     {
@@ -39,11 +39,11 @@
       "id": "noticias_programa",
       "url": "https://sigaa.ufpb.br/sigaa/public/programa/noticiasGerais.jsf?id=1931&lc=pt_BR",
       "status": "verificado",
-      "changed": false,
-      "digest": "d8c3394db63c95215c1a204b1a55921551d87d76a5e51ed6d573db5ed307d1c4",
+      "changed": true,
+      "digest": "c1f0cd2a87213719a970228e03e27bd157130474d53a93bb715aa78c4e2ffd99",
       "required": true,
-      "bytes": 155655,
-      "count": 1
+      "bytes": 156283,
+      "count": 2
     }
   ],
   "attachments": [
@@ -55,16 +55,59 @@
       "sha256": "08083519bec9a321b17f7983d6df2e389c8efdab1453c137c83d6c59bfd2e6c5",
       "bytes": 674660,
       "catalog_hash": "e170295d8918bebd4e73e32fa2839525"
+    },
+    {
+      "url": "https://sig-arq.ufpb.br/arquivos/2026132243fc8c9861735be2db5bdbfdd/ISENCOES_PROCESSO_SELETIVO_2027_assinado.pdf",
+      "type": "anexo_aviso_pdf",
+      "status": "verificado",
+      "changed": false,
+      "sha256": "e084bd91fbfe08abcd33899c75ba8b4f01616ec0fc930413dce9cfcc09eb90af",
+      "bytes": 141666,
+      "catalog_hash": null
     }
   ],
-  "notices": [],
+  "notices": [
+    {
+      "arquivo_noticia": {
+        "content_type": "application/pdf",
+        "hash": "98b5f1adda6117abdc1de6b427cbb374",
+        "id": 9861735,
+        "length": 141666,
+        "link": "https://sig-arq.ufpb.br/arquivos/2026132243fc8c9861735be2db5bdbfdd/ISENCOES_PROCESSO_SELETIVO_2027_assinado.pdf",
+        "nome": "ISENCOES_PROCESSO_SELETIVO_2027_assinado.pdf"
+      },
+      "data_criacao": "2026-12-22T14:29:45.591172",
+      "descricao": "<p><span style=\"color: rgb(51,51,51);background-color: rgb(255,255,255);font-size: 14px;font-family: Helvetica Neue\", Helvetica, Arial, sans-serif;\">A Coordenação do Programa de Pós-Graduação em Direitos Humanos, Cidadania e Políticas Públicas torna público o Resultado das solicitações de isenção da taxa de inscrição do processo seletivo 2027 (ANEXO), conforme Edital 10/PPGDH/2026.</span>&nbsp;</p>\n",
+      "edital": {
+        "id": 49486797
+      },
+      "id": 4294,
+      "publicada": true,
+      "titulo": "PROCESSO SELETIVO 2027: RESULTADO DAS SOLICITAÇÕES DE ISENÇÃO DE TAXA DE INSCRIÇÃO"
+    }
+  ],
   "program_news": [
     {
       "url": "https://sigaa.ufpb.br/sigaa/public/programa/noticias_desc.jsf?lc=pt_BR&id=1931&noticia=494732021",
       "title": "PROCESSO SELETIVO 2027: EDITAL PUBLICADO !"
+    },
+    {
+      "url": "https://sigaa.ufpb.br/sigaa/public/programa/noticias_desc.jsf?lc=pt_BR&id=1931&noticia=497122551",
+      "title": "PROCESSO SELETIVO 2027: RESULTADO DAS SOLICITAÇÕES DE ISENÇÃO DE TAXA DE INSCRIÇÃO"
     }
   ],
-  "alerts": [],
+  "alerts": [
+    {
+      "source": "avisos_edital_api",
+      "url": "https://api.ufpb.br/sigaa/processo-seletivo/publico/editais/49486797/noticias",
+      "type": "conteudo_alterado"
+    },
+    {
+      "source": "noticias_programa",
+      "url": "https://sigaa.ufpb.br/sigaa/public/programa/noticiasGerais.jsf?id=1931&lc=pt_BR",
+      "type": "titulos_ou_links_alterados"
+    }
+  ],
   "selection_page": "https://sigaa.ufpb.br/publico/processo-seletivo/editais/49486797",
   "method": "API oficial usada pelo portal público SIGAA; fingerprint canônico JSON; SHA-256 de PDF e notícias."
 }
