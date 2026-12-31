@@ -1,57 +1,101 @@
 {
   "schema": "horizonte-monitor-v2",
-  "checked_at": "2026-12-30T22:10:34.364617+00:00",
-  "last_successful": "2026-12-30T16:12:32.103978+00:00",
-  "status": "falha",
-  "message": "Cobertura incompleta: confira fontes oficiais e os erros abaixo.",
+  "checked_at": "2026-12-31T06:32:31.247938+00:00",
+  "last_successful": "2026-12-31T06:32:31.247938+00:00",
+  "status": "verificado",
+  "message": "Edital 10/2026 validado diretamente na API oficial, seu PDF por SHA-256, avisos, ofertas e notícias.",
   "sources": [
     {
       "id": "edital_api",
       "url": "https://api.ufpb.br/sigaa/processo-seletivo/publico/editais/49486797",
-      "status": "erro",
+      "status": "verificado",
       "changed": false,
       "digest": "8a64b0bc0f9b61b54546d764b059ef73039c25bfe34033dbd34f2d99ea9c31b9",
       "required": true,
-      "error": "<urlopen error timed out>"
+      "bytes": 8575,
+      "baseline": false
     },
     {
       "id": "avisos_edital_api",
       "url": "https://api.ufpb.br/sigaa/processo-seletivo/publico/editais/49486797/noticias",
-      "status": "erro",
+      "status": "verificado",
       "changed": false,
       "digest": "135012997a19ecbf79748aa1c8684ef84a31e5ba7a148a47eb0254d5443e7360",
       "required": true,
-      "error": "<urlopen error timed out>"
+      "bytes": 935,
+      "baseline": false
     },
     {
       "id": "ofertas_api",
       "url": "https://api.ufpb.br/sigaa/processo-seletivo/publico/editais/49486797/ofertas",
-      "status": "erro",
+      "status": "verificado",
       "changed": false,
       "digest": "6c210efadc831367ec5f36c84dba2bd1dfe15045a81564170241669f92001adb",
       "required": true,
-      "error": "<urlopen error timed out>"
+      "bytes": 1418,
+      "baseline": false
     },
     {
       "id": "noticias_programa",
       "url": "https://sigaa.ufpb.br/sigaa/public/programa/noticiasGerais.jsf?id=1931&lc=pt_BR",
-      "status": "erro",
+      "status": "verificado",
       "changed": false,
       "digest": "c1f0cd2a87213719a970228e03e27bd157130474d53a93bb715aa78c4e2ffd99",
       "required": true,
-      "error": "<urlopen error timed out>"
+      "bytes": 156283,
+      "count": 2
     }
   ],
   "attachments": [
     {
-      "url": "https://api.ufpb.br/sigaa/processo-seletivo/publico/editais/49486797",
+      "url": "https://sig-arq.ufpb.br/arquivos/202622015321699794947f367db653a94/EDITAL_PPGDH_2027_-_VERSO_FINAL.pdf",
       "type": "edital_pdf",
-      "status": "erro",
-      "error": "API indisponível: não foi possível resolver PDF oficial"
+      "status": "verificado",
+      "changed": false,
+      "sha256": "08083519bec9a321b17f7983d6df2e389c8efdab1453c137c83d6c59bfd2e6c5",
+      "bytes": 674660,
+      "catalog_hash": "e170295d8918bebd4e73e32fa2839525"
+    },
+    {
+      "url": "https://sig-arq.ufpb.br/arquivos/2026132243fc8c9861735be2db5bdbfdd/ISENCOES_PROCESSO_SELETIVO_2027_assinado.pdf",
+      "type": "anexo_aviso_pdf",
+      "status": "verificado",
+      "changed": false,
+      "sha256": "e084bd91fbfe08abcd33899c75ba8b4f01616ec0fc930413dce9cfcc09eb90af",
+      "bytes": 141666,
+      "catalog_hash": null
     }
   ],
-  "notices": [],
-  "program_news": [],
+  "notices": [
+    {
+      "arquivo_noticia": {
+        "content_type": "application/pdf",
+        "hash": "98b5f1adda6117abdc1de6b427cbb374",
+        "id": 9861735,
+        "length": 141666,
+        "link": "https://sig-arq.ufpb.br/arquivos/2026132243fc8c9861735be2db5bdbfdd/ISENCOES_PROCESSO_SELETIVO_2027_assinado.pdf",
+        "nome": "ISENCOES_PROCESSO_SELETIVO_2027_assinado.pdf"
+      },
+      "data_criacao": "2026-12-22T14:29:45.591172",
+      "descricao": "<p><span style=\"color: rgb(51,51,51);background-color: rgb(255,255,255);font-size: 14px;font-family: Helvetica Neue\", Helvetica, Arial, sans-serif;\">A Coordenação do Programa de Pós-Graduação em Direitos Humanos, Cidadania e Políticas Públicas torna público o Resultado das solicitações de isenção da taxa de inscrição do processo seletivo 2027 (ANEXO), conforme Edital 10/PPGDH/2026.</span>&nbsp;</p>\n",
+      "edital": {
+        "id": 49486797
+      },
+      "id": 4294,
+      "publicada": true,
+      "titulo": "PROCESSO SELETIVO 2027: RESULTADO DAS SOLICITAÇÕES DE ISENÇÃO DE TAXA DE INSCRIÇÃO"
+    }
+  ],
+  "program_news": [
+    {
+      "url": "https://sigaa.ufpb.br/sigaa/public/programa/noticias_desc.jsf?lc=pt_BR&id=1931&noticia=494732021",
+      "title": "PROCESSO SELETIVO 2027: EDITAL PUBLICADO !"
+    },
+    {
+      "url": "https://sigaa.ufpb.br/sigaa/public/programa/noticias_desc.jsf?lc=pt_BR&id=1931&noticia=497122551",
+      "title": "PROCESSO SELETIVO 2027: RESULTADO DAS SOLICITAÇÕES DE ISENÇÃO DE TAXA DE INSCRIÇÃO"
+    }
+  ],
   "alerts": [],
   "selection_page": "https://sigaa.ufpb.br/publico/processo-seletivo/editais/49486797",
   "method": "API oficial usada pelo portal público SIGAA; fingerprint canônico JSON; SHA-256 de PDF e notícias."
