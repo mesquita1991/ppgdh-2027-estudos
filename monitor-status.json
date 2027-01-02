@@ -1,7 +1,7 @@
 {
   "schema": "horizonte-monitor-v2",
-  "checked_at": "2027-01-02T06:31:14.713620+00:00",
-  "last_successful": "2027-01-02T06:31:14.713620+00:00",
+  "checked_at": "2027-01-02T15:23:07.629741+00:00",
+  "last_successful": "2027-01-02T15:23:07.629741+00:00",
   "status": "verificado",
   "message": "Edital 10/2026 validado diretamente na API oficial, seu PDF por SHA-256, avisos, ofertas e notícias.",
   "sources": [
